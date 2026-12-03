@@ -45,11 +45,17 @@ header {
 
 .navbar {
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-start;
   align-items: center;
-  padding: 1rem 2rem;
-  max-width: 1200px;
+  flex-wrap: nowrap;
+  gap: 1rem;
+  padding: 0.85rem 1.5rem;
+  max-width: 1320px;
   margin: 0 auto;
+}
+
+.logo {
+  flex-shrink: 0;
 }
 
 .logo h1 {
@@ -73,7 +79,9 @@ a.logo {
 .nav-links {
   display: flex;
   list-style: none;
-  gap: 1.5rem;
+  align-items: center;
+  gap: 0.95rem;
+  margin-left: auto;
 }
 
 .nav-links a {
@@ -81,6 +89,8 @@ a.logo {
   color: var(--text);
   font-weight: 500;
   transition: color 0.2s;
+  white-space: nowrap;
+  font-size: 0.95rem;
 }
 
 .nav-links a:hover,
@@ -136,7 +146,19 @@ a.logo {
 .nav-actions {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: 0.65rem;
+  flex-shrink: 0;
+  margin-left: 0.75rem;
+}
+
+.nav-actions .lang-switch,
+.nav-actions .btn {
+  white-space: nowrap;
+}
+
+.nav-btn {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
 }
 
 .lang-switch {
@@ -609,25 +631,39 @@ footer {
   .about-image img {
     margin: 0 auto;
   }
+}
+
+/* Collapse the nav before labels wrap or overlap (this happens well above 900px). */
+@media (max-width: 1200px) {
   .nav-links {
     display: none;
     flex-direction: column;
+    align-items: stretch;
+    gap: 0;
     position: absolute;
     top: 100%;
     left: 0;
     right: 0;
     background: white;
-    padding: 1rem;
+    padding: 0.75rem 1.5rem 1rem;
     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-left: 0;
+    z-index: 99;
+  }
+  .nav-links a {
+    display: block;
+    padding: 0.7rem 0;
+    font-size: 1rem;
   }
   .nav-links.active {
     display: flex;
   }
   .menu-toggle {
     display: block;
+    margin-left: 0.25rem;
   }
-  .nav-btn {
-    display: none;
+  .nav-actions {
+    margin-left: auto;
   }
 }
 
