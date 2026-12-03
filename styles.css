@@ -65,10 +65,15 @@ header {
   text-transform: uppercase;
 }
 
+a.logo {
+  text-decoration: none;
+  color: inherit;
+}
+
 .nav-links {
   display: flex;
   list-style: none;
-  gap: 2rem;
+  gap: 1.5rem;
 }
 
 .nav-links a {
@@ -78,7 +83,8 @@ header {
   transition: color 0.2s;
 }
 
-.nav-links a:hover {
+.nav-links a:hover,
+.nav-links a[aria-current="page"] {
   color: var(--blue);
 }
 
@@ -855,4 +861,197 @@ footer {
 
 .legal-page a {
   color: var(--blue);
+}
+
+
+/* Meet the Teachers page */
+.page-intro {
+  text-align: center;
+  padding: 3.5rem 1.5rem 1.25rem;
+}
+
+.page-intro h1 {
+  font-size: 2.6rem;
+  margin-bottom: 0.85rem;
+}
+
+.page-intro .intro-text {
+  max-width: 40rem;
+  margin: 0 auto;
+  color: var(--text-light);
+  font-size: 1.05rem;
+}
+
+.teacher-profiles {
+  padding: 1.5rem 0 3rem;
+}
+
+.teacher-profile {
+  display: grid;
+  grid-template-columns: minmax(200px, 260px) 1fr;
+  gap: 2rem;
+  align-items: start;
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  border-top: 4px solid var(--blue);
+  padding: 1.75rem;
+  margin-bottom: 2rem;
+}
+
+.teacher-photo {
+  background: var(--cream);
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.teacher-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center top;
+}
+
+.teacher-body h2 {
+  font-size: 1.7rem;
+  margin-bottom: 0.25rem;
+}
+
+.teacher-role {
+  color: var(--blue);
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.teacher-body p {
+  margin-bottom: 0.9rem;
+  color: var(--text);
+}
+
+.teacher-body .btn {
+  margin-top: 0.5rem;
+}
+
+.teachers-cta {
+  text-align: center;
+  padding: 0 1.5rem 5rem;
+}
+
+.teachers-cta h2 {
+  font-size: 2rem;
+  margin-bottom: 0.6rem;
+}
+
+.teachers-cta p {
+  max-width: 36rem;
+  margin: 0 auto 1.5rem;
+  color: var(--text-light);
+}
+
+/* Homepage teacher previews */
+.teacher-previews {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.teacher-preview {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 1.25rem;
+  align-items: center;
+  background: var(--cream);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  padding: 1.25rem;
+  text-decoration: none;
+  color: inherit;
+  border-top: 4px solid var(--blue);
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+a.teacher-preview:hover {
+  box-shadow: 0 6px 24px rgba(44, 90, 133, 0.14);
+  transform: translateY(-2px);
+}
+
+.teacher-preview-photo {
+  width: 120px;
+  height: 150px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--white);
+}
+
+.teacher-preview-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+.teacher-preview h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.35rem;
+}
+
+.teacher-preview p {
+  color: var(--text-light);
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.teachers-more {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+@media (max-width: 800px) {
+  .teacher-profile {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .teacher-photo {
+    max-width: 280px;
+    margin: 0 auto;
+  }
+
+  .teacher-photo img {
+    max-height: 420px;
+    margin: 0 auto;
+  }
+
+  .teacher-body .btn {
+    display: inline-block;
+  }
+
+  .teacher-previews {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .page-intro h1 {
+    font-size: 2rem;
+  }
+
+  .teacher-preview {
+    grid-template-columns: 96px 1fr;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .teacher-preview-photo {
+    width: 96px;
+    height: 120px;
+  }
+}
+
+.faq a {
+  color: var(--blue);
+  font-weight: 500;
 }
