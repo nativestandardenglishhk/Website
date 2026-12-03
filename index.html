@@ -27,7 +27,7 @@
   <meta name="twitter:description" content="Personalised one-to-one English tutoring in Hong Kong with Teacher William and Teacher Vera. Home sessions for ages 2–18.">
   <meta name="twitter:image" content="https://nativestandardenglish.com/images/hero-book.jpg">
   
-  <link rel="stylesheet" href="styles.css?v=20261203h">
+  <link rel="stylesheet" href="styles.css?v=20261203l">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -58,26 +58,41 @@
 </head>
 <body>
   <header>
-    <nav class="navbar">
+        <nav class="navbar">
       <a href="index.html" class="logo">
         <h1>Native Standard</h1>
         <span>English Tutoring</span>
       </a>
-      <ul class="nav-links">
-        <li><a href="#programs">Programs</a></li>
-        <li><a href="#test-prep">Test Prep</a></li>
-        <li><a href="#subscriptions">Subscriptions</a></li>
-        <li><a href="#approach">Approach</a></li>
+      <ul class="nav-links" id="site-nav">
+        <li class="has-sub">
+          <button type="button" class="nav-sub-toggle" aria-expanded="false" aria-controls="nav-programs" aria-haspopup="true">Programs</button>
+          <ul id="nav-programs" class="nav-sub">
+          <li><a href="primary.html">Primary</a></li>
+          <li><a href="secondary.html">Secondary</a></li>
+          <li><a href="university.html">University / Test Prep</a></li>
+          </ul>
+        </li>
+        <li class="has-sub">
+          <button type="button" class="nav-sub-toggle" aria-expanded="false" aria-controls="nav-test-prep" aria-haspopup="true">Test Prep</button>
+          <ul id="nav-test-prep" class="nav-sub">
+          <li><a href="dse.html">HKDSE</a></li>
+          <li><a href="igcse.html">IGCSE</a></li>
+          <li><a href="ib.html">IB</a></li>
+          <li><a href="ielts.html">IELTS</a></li>
+          <li><a href="toefl.html">TOEFL</a></li>
+          <li><a href="school-english.html">School English</a></li>
+          </ul>
+        </li>
         <li><a href="teachers.html">Teachers</a></li>
         <li><a href="free-resources.html">Free Resources</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
         <li><a href="account.html">My Account</a></li>
       </ul>
       <div class="nav-actions">
         <a href="zh.html" class="lang-switch">中文</a>
-        <a href="https://wa.me/85252887555" class="btn btn-primary nav-btn" target="_blank">Book a Consultation</a>
+        <a href="https://wa.me/85252887555" class="btn btn-primary nav-btn" target="_blank" rel="noopener">Book a Consultation</a>
       </div>
-      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="site-nav">☰</button>
     </nav>
   </header>
 
@@ -94,7 +109,7 @@
         </div>
       </div>
       <div class="hero-image">
-        <img src="images/hero-book.jpg?v=20261203h" alt="Open book illustration" width="1168" height="784" onerror="this.removeAttribute('alt'); this.style.display='none'; if (this.parentElement) this.parentElement.hidden = true;">
+        <img src="images/hero-book.jpg?v=20261203i" alt="Open book illustration" width="1168" height="784" onerror="this.removeAttribute('alt'); this.style.display='none'; if (this.parentElement) this.parentElement.hidden = true;">
       </div>
     </section>
 
@@ -102,96 +117,68 @@
     <section id="programs" class="programs">
       <div class="container">
         <h2>Supporting Every Stage of Learning</h2>
-        <p class="section-subtitle">Age-appropriate tutoring that builds confidence, skills, and a love for English.</p>
+        <p class="section-subtitle">Age-appropriate tutoring that builds confidence, skills, and a love for English. Choose a stage to see what Native Standard English offers.</p>
         <div class="age-cards">
-          <a href="#detail-2-4" class="age-card">
+          <a href="primary.html" class="age-card">
+            <div class="icon-circle">🌱</div>
+            <h3>Primary</h3>
+            <p class="age-label">Early learning through primary years</p>
+            <p>Age-appropriate tutoring that builds foundations, confidence, and school-ready English — from first words through primary comprehension, writing, and self-expression.</p>
+            <span class="test-card-link">View the Primary page</span>
+          </a>
+          <a href="secondary.html" class="age-card">
+            <div class="icon-circle">📘</div>
+            <h3>Secondary</h3>
+            <p class="age-label">Academic English and exam paths</p>
+            <p>Support for school English, academic writing, and public exams such as HKDSE, IGCSE, and IB, with a personalised plan for each student.</p>
+            <span class="test-card-link">View the Secondary page</span>
+          </a>
+          <a href="university.html" class="age-card">
+            <div class="icon-circle">🎓</div>
+            <h3>University / Test Prep</h3>
+            <p class="age-label">University English and admissions tests</p>
+            <p>One-to-one preparation for IELTS, TOEFL, and other university-entrance English tests, plus academic writing for older students.</p>
+            <span class="test-card-link">View the University / Test Prep page</span>
+          </a>
+        </div>
+        <h3 class="programs-by-age">Or browse by age</h3>
+        <div class="age-cards age-cards--four">
+          <a href="primary.html#early-learning" class="age-card">
             <div class="icon-circle">🌱</div>
             <h3>2–4 Years</h3>
             <p class="age-label">Early Learning</p>
             <p>Gentle introduction to English through songs, stories, play, and everyday language. Builds listening, first words, and confidence before formal schooling.</p>
+            <span class="test-card-link">Read more on the Primary page</span>
           </a>
-          <a href="#detail-5-7" class="age-card">
+          <a href="primary.html#foundation" class="age-card">
             <div class="icon-circle">📖</div>
             <h3>5–7 Years</h3>
             <p class="age-label">Foundation</p>
             <p>Building strong foundations in reading, phonics, and communication through engaging, play-based learning. Ideal for early confidence and school readiness.</p>
+            <span class="test-card-link">Read more on the Primary page</span>
           </a>
-          <a href="#detail-8-11" class="age-card">
+          <a href="primary.html#comprehensive" class="age-card">
             <div class="icon-circle">💬</div>
             <h3>8–11 Years</h3>
             <p class="age-label">Comprehensive</p>
             <p>Developing comprehension, writing, grammar, and critical thinking to support school success and stronger communication skills.</p>
+            <span class="test-card-link">Read more on the Primary page</span>
           </a>
-          <a href="#detail-12" class="age-card">
+          <a href="secondary.html#advanced" class="age-card">
             <div class="icon-circle">🎓</div>
             <h3>12+ Years</h3>
             <p class="age-label">Advanced</p>
             <p>Exam preparation, academic writing, and advanced communication skills for school, assessments, and future goals.</p>
+            <span class="test-card-link">Read more on the Secondary page</span>
           </a>
         </div>
       </div>
     </section>
-
-    <!-- Program Details -->
-    <section id="program-details" class="program-details">
-      <div class="container">
-        <h2>Program Details by Age Group</h2>
-        <p class="section-subtitle">A closer look at what each stage focuses on and how sessions are structured.</p>
-        
-        <div class="detail-block" id="detail-2-4">
-          <h3>2–4 Years · Early Learning</h3>
-          <p>Short, playful sessions that follow your child’s natural curiosity and introduce English through songs, stories, and everyday interaction.</p>
-          <ul>
-            <li><strong>Songs, rhymes & simple stories:</strong> Familiar tunes and short narratives that build listening and enjoyment.</li>
-            <li><strong>Everyday words and sounds:</strong> First vocabulary and gentle sound play in a low-pressure setting.</li>
-            <li><strong>Listening and first speaking through play:</strong> Simple responses and imitation during games and activities.</li>
-            <li><strong>Gentle school readiness and routines:</strong> Early exposure to classroom language and structured play.</li>
-            <li><strong>Approach:</strong> Sessions are short and flexible, using songs, toys, and movement to keep young learners engaged.</li>
-          </ul>
-        </div>
-
-        <div class="detail-block" id="detail-5-7">
-          <h3>5–7 Years · Foundation</h3>
-          <p>Early years focus on building a strong, confident base through play, stories, and natural interaction with authentic American English.</p>
-          <ul>
-            <li><strong>Phonics & early reading:</strong> Letter-sound connections, blending, and first books in a fun, low-pressure way.</li>
-            <li><strong>Speaking & listening:</strong> Everyday vocabulary, simple conversations, songs, and confidence to use English.</li>
-            <li><strong>School readiness:</strong> Support for classroom language, following instructions, and early writing skills.</li>
-            <li><strong>Approach:</strong> Short, engaging activities tailored to attention span and interests. Progress is gentle and visible.</li>
-          </ul>
-        </div>
-
-        <div class="detail-block" id="detail-8-11">
-          <h3>8–11 Years · Comprehensive</h3>
-          <p>Primary years build balanced skills across all areas so school English feels more manageable and enjoyable.</p>
-          <ul>
-            <li><strong>Reading comprehension:</strong> Understanding stories and texts, vocabulary growth, and discussing ideas.</li>
-            <li><strong>Writing & grammar:</strong> Clear sentences, short paragraphs, common structures, and accuracy without overload.</li>
-            <li><strong>Speaking & confidence:</strong> Expressing opinions, describing, and reducing hesitation in English.</li>
-            <li><strong>School support:</strong> Homework help, school topics, and strategies that transfer to class.</li>
-            <li><strong>Approach:</strong> Mix of guided practice and independent work, adjusted weekly based on progress.</li>
-          </ul>
-        </div>
-
-        <div class="detail-block" id="detail-12">
-          <h3>12+ Years · Advanced</h3>
-          <p>Secondary and older students receive targeted support for academic demands, exams, and real communication.</p>
-          <ul>
-            <li><strong>Academic writing:</strong> Essays, structure, clarity, and developing stronger arguments.</li>
-            <li><strong>Exam techniques:</strong> Reading strategies, time management, and common question types (school tests or public exams).</li>
-            <li><strong>Advanced language:</strong> Wider vocabulary, natural phrasing, and more sophisticated speaking.</li>
-            <li><strong>Confidence & independence:</strong> Tools students can use on their own between sessions.</li>
-            <li><strong>Approach:</strong> Goal-oriented sessions with clear focus areas and regular feedback on progress.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
     <!-- Test Preparation -->
     <section id="test-prep" class="test-prep">
       <div class="container">
         <h2>Test Preparation</h2>
-        <p class="section-subtitle">Targeted support for major exams and assessments relevant to Hong Kong students.</p>
+        <p class="section-subtitle">Targeted support for major exams and assessments relevant to Hong Kong students. Every card below that has its own page is a link.</p>
         <div class="test-grid">
           <a class="test-card" href="dse.html">
             <h3>HKDSE</h3>
@@ -203,10 +190,11 @@
             <p>Paper 1 Reading and Paper 2 Directed Writing and Composition. Focus on comprehension, writing accuracy, and exam technique.</p>
             <span class="test-card-link">View details &amp; free samples</span>
           </a>
-          <div class="test-card">
-            <h3>IB Diploma</h3>
-            <p>Support for IB English assessments, essays, oral work, and related components. Sessions focus on analysis, structure, and the language skills needed for strong results.</p>
-          </div>
+          <a class="test-card" href="ib.html">
+            <h3>IB</h3>
+            <p>Support for IB English assessments, essays, oral work, and related components. Sessions focus on analysis, structure, and the language skills needed for this work.</p>
+            <span class="test-card-link">View the IB page</span>
+          </a>
           <a class="test-card" href="ielts.html">
             <h3>IELTS</h3>
             <p>Academic and General Training. Band-score strategies for Listening, Reading, Writing, and Speaking with authentic practice and feedback.</p>
@@ -217,19 +205,25 @@
             <p>Integrated skills practice for university applications. Emphasis on academic reading, listening, writing, and speaking tasks.</p>
             <span class="test-card-link">View details &amp; free samples</span>
           </a>
-          <div class="test-card">
+          <a class="test-card" href="school-english.html">
+            <h3>School / International-School English</h3>
+            <p>Support for school internal exams and the writing needed for an international school. Sessions are tailored to the student’s school work.</p>
+            <span class="test-card-link">View details</span>
+          </a>
+          <div class="test-card test-card-consult">
             <h3>SAT</h3>
-            <p>Evidence-Based Reading and Writing section. Vocabulary in context, command of evidence, and rhetorical skills for US university applications.</p>
+            <p>Evidence-Based Reading and Writing section. Vocabulary in context, command of evidence, and rhetorical skills for US university applications. There is no standalone SAT page; please book a consultation if this is the focus.</p>
+            <a class="test-card-link" href="https://wa.me/85252887555" target="_blank" rel="noopener">Book a consultation</a>
           </div>
-          <div class="test-card">
+          <div class="test-card test-card-consult">
             <h3>Cambridge English</h3>
-            <p>KET, PET, FCE, CAE, and CPE. Structured preparation for Cambridge exams popular with international schools and universities.</p>
+            <p>KET, PET, FCE, CAE, and CPE. Structured preparation for Cambridge exams popular with international schools and universities. There is no standalone Cambridge page; please book a consultation if this is the focus.</p>
+            <a class="test-card-link" href="https://wa.me/85252887555" target="_blank" rel="noopener">Book a consultation</a>
           </div>
         </div>
-        <p class="test-note">Also available: school internal exams, TSA (primary), ACT, and other assessments. Sessions are tailored to the specific exam format and your child’s target score or grade.</p>
+        <p class="test-note">Also available: TSA (primary), ACT, and other assessments. Sessions are tailored to the specific exam format and your child’s goals. These do not have standalone pages — please use a free consultation to discuss them.</p>
       </div>
     </section>
-
     <!-- Subscriptions -->
     <section id="subscriptions" class="subscriptions">
       <div class="container">
@@ -256,7 +250,7 @@
               <li>Worksheets & downloadable PDFs</li>
             </ul>
             <div class="price">HK$399 / month</div>
-            <a href="dse.html" class="btn btn-primary">View Details</a>
+            <a href="igcse.html" class="btn btn-primary">View Details</a>
           </div>
           <div class="sub-card">
             <h3>IELTS</h3>
@@ -267,7 +261,7 @@
               <li>Worksheets & downloadable PDFs</li>
             </ul>
             <div class="price">HK$399 / month</div>
-            <a href="dse.html" class="btn btn-primary">View Details</a>
+            <a href="ielts.html" class="btn btn-primary">View Details</a>
           </div>
           <div class="sub-card">
             <h3>TOEFL iBT</h3>
@@ -278,19 +272,63 @@
               <li>Worksheets & downloadable PDFs</li>
             </ul>
             <div class="price">HK$399 / month</div>
-            <a href="igcse.html" class="btn btn-primary">View Details</a>
+            <a href="toefl.html" class="btn btn-primary">View Details</a>
           </div>
         </div>
       </div>
     </section>
 
 
+    <section id="ps-materials" class="ps-materials">
+      <div class="container">
+        <h2>Primary and Secondary Materials</h2>
+        <p class="section-subtitle">小學及中學材料 — School English exams (P1–P6 and S1–S6), TSA practice, Pre-S1 HKAT practice, and workbooks. S4–S6 are school-internal, DSE-aligned exams, not official HKDSE papers. Each subscription is HK$399 / month.</p>
+        <div class="sub-grid">
+          <div class="sub-card">
+            <h3>Primary</h3>
+            <p class="zh">小學</p>
+            <ul>
+              <li>P1–P6 school English exams</li>
+              <li>P3 and P6 TSA practice</li>
+              <li>Pre-S1 HKAT practice (Mocks 1–6)</li>
+              <li>P5–P6 vocabulary workbook and writing workshop</li>
+            </ul>
+            <div class="price">HK$399 / month</div>
+            <a href="primary.html#materials" class="btn btn-primary">View details &amp; free samples</a>
+          </div>
+          <div class="sub-card">
+            <h3>Secondary</h3>
+            <p class="zh">中學</p>
+            <ul>
+              <li>S1–S3 school English exams and S3 TSA practice</li>
+              <li>S4–S6 school-internal, DSE-aligned school exams (not official HKDSE)</li>
+            </ul>
+            <div class="price">HK$399 / month</div>
+            <a href="secondary.html#materials" class="btn btn-primary">View details &amp; free samples</a>
+          </div>
+        </div>
+        <p class="test-note">Free watermarked samples are on the Free Resources page. Full unmarked papers, answer keys, teacher guides, and listening audio come with the subscription, once checkout is live.</p>
+      </div>
+    </section>
+
     <!-- Free Resources -->
     <section id="free-resources" class="free-resources-preview">
       <div class="container">
         <h2>Free Resources</h2>
-        <p class="section-subtitle">免費資源 — Download watermarked free samples for HKDSE, IGCSE First Language English, IELTS, and TOEFL.</p>
+        <p class="section-subtitle">免費資源 — Download watermarked free samples for Primary and Secondary school English and TSA practice, as well as HKDSE, IGCSE, IELTS, and TOEFL.</p>
         <div class="free-resource-groups">
+          <a class="free-resource-card" href="free-resources.html#primary">
+            <h3>Primary</h3>
+            <p class="zh">小學</p>
+            <p>40 free watermarked samples, including P1–P6 school English Exam 1 papers, P3 and P6 TSA practice, a P5–P6 workbook unit, and a Pre-S1 HKAT student paper.</p>
+            <span class="test-card-link">Download samples</span>
+          </a>
+          <a class="free-resource-card" href="free-resources.html#secondary">
+            <h3>Secondary</h3>
+            <p class="zh">中學</p>
+            <p>35 free watermarked samples, including S1–S3 school English Exam 1 and S3 TSA practice, plus S4–S6 school-internal, DSE-aligned Exam 1 papers (not official HKDSE).</p>
+            <span class="test-card-link">Download samples</span>
+          </a>
           <a class="free-resource-card" href="free-resources.html#hkdse">
             <h3>HKDSE English</h3>
             <p class="zh">香港中學文憑試英文科</p>
@@ -441,7 +479,7 @@
         <div class="teacher-previews">
           <a class="teacher-preview" href="teachers.html#teacher-william">
             <div class="teacher-preview-photo teacher-photo--william">
-              <img src="images/teacher-william.jpg?v=20261203h" alt="Teacher William" width="180" height="270">
+              <img src="images/teacher-william.jpg?v=20261203i" alt="Teacher William" width="180" height="270">
             </div>
             <div class="teacher-preview-body">
               <h3>Teacher William</h3>
@@ -450,7 +488,7 @@
           </a>
           <a class="teacher-preview" href="teachers.html#teacher-vera">
             <div class="teacher-preview-photo">
-              <img src="images/teacher-vera.jpg?v=20261203h" alt="Teacher Vera" width="180" height="270">
+              <img src="images/teacher-vera.jpg?v=20261203i" alt="Teacher Vera" width="180" height="270">
             </div>
             <div class="teacher-preview-body">
               <h3>Teacher Vera</h3>
@@ -470,12 +508,12 @@
         <div class="qr-codes">
           <div class="qr-item">
             <h3>WhatsApp</h3>
-            <img src="images/whatsapp-qr.jpg?v=20261203h" alt="WhatsApp QR Code" onerror="this.removeAttribute('alt'); this.style.display='none'; if (this.parentElement) this.parentElement.hidden = true;">
+            <img src="images/whatsapp-qr.jpg?v=20261203i" alt="WhatsApp QR Code" onerror="this.removeAttribute('alt'); this.style.display='none'; if (this.parentElement) this.parentElement.hidden = true;">
             <p><a href="https://wa.me/85252887555" target="_blank">Message on WhatsApp</a></p>
           </div>
           <div class="qr-item">
             <h3>WeChat</h3>
-            <img src="images/wechat-qr.jpg?v=20261203h" alt="WeChat QR Code" onerror="this.removeAttribute('alt'); this.style.display='none'; if (this.parentElement) this.parentElement.hidden = true;">
+            <img src="images/wechat-qr.jpg?v=20261203i" alt="WeChat QR Code" onerror="this.removeAttribute('alt'); this.style.display='none'; if (this.parentElement) this.parentElement.hidden = true;">
             <p>Scan to add on WeChat</p>
           </div>
         </div>
@@ -490,30 +528,45 @@
     </section>
   </main>
 
-  <footer>
+    <footer>
     <div class="container footer-inner">
       <p>Native Standard English &copy; 2026. Personalised Tutoring. Purposeful Learning. Lasting Results.</p>
+      <nav class="footer-sitemap" aria-label="Site pages">
+        <div class="footer-col">
+          <h3>Programs</h3>
+          <a href="primary.html">Primary</a>
+          <a href="secondary.html">Secondary</a>
+          <a href="university.html">University / Test Prep</a>
+        </div>
+        <div class="footer-col">
+          <h3>Test Prep</h3>
+          <a href="dse.html">HKDSE</a>
+          <a href="igcse.html">IGCSE</a>
+          <a href="ib.html">IB</a>
+          <a href="ielts.html">IELTS</a>
+          <a href="toefl.html">TOEFL</a>
+          <a href="school-english.html">School English</a>
+        </div>
+        <div class="footer-col">
+          <h3>More</h3>
+          <a href="teachers.html">Teachers</a>
+          <a href="free-resources.html">Free Resources</a>
+          <a href="index.html#contact">Contact</a>
+          <a href="index.html#subscriptions">Subscriptions</a>
+          <a href="account.html">My Account</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+        </div>
+      </nav>
       <nav class="footer-social" aria-label="Social media">
         <a href="https://www.instagram.com/nativestandardenglish/" target="_blank" rel="noopener">Instagram</a>
         <a href="https://www.threads.com/@nativestandardenglish" target="_blank" rel="noopener">Threads</a>
         <a href="https://www.facebook.com/people/Native-Standard-English-Hong-Kong/61595667104503/" target="_blank" rel="noopener">Facebook</a>
         <a href="https://wa.me/85252887555" target="_blank" rel="noopener">WhatsApp</a>
       </nav>
-      <nav class="footer-legal" aria-label="Site pages">
-        <a href="teachers.html">Teachers</a>
-        <a href="free-resources.html">Free Resources</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-      </nav>
     </div>
   </footer>
 
-  <script>
-    const menuToggle = document.querySelector('.menu-toggle');
-    const navLinks = document.querySelector('.nav-links');
-    menuToggle.addEventListener('click', () => {
-      navLinks.classList.toggle('active');
-    });
-  </script>
+  <script src="nav.js?v=20261203l"></script>
 </body>
 </html>

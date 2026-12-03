@@ -26,7 +26,7 @@
   <meta name="twitter:description" content="認識 William 老師與 Vera 老師。香港個人化上門一對一英語教學。">
   <meta name="twitter:image" content="https://nativestandardenglish.com/images/hero-book.jpg">
 
-  <link rel="stylesheet" href="styles.css?v=20261203h">
+  <link rel="stylesheet" href="styles.css?v=20261203l">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
@@ -75,16 +75,31 @@
 </head>
 <body>
   <header>
-    <nav class="navbar">
+        <nav class="navbar">
       <a href="zh.html" class="logo">
         <h1>Native Standard</h1>
         <span>English Tutoring</span>
       </a>
-      <ul class="nav-links">
-        <li><a href="zh.html#programs">課程</a></li>
-        <li><a href="zh.html#test-prep">考試準備</a></li>
-        <li><a href="zh.html#subscriptions">訂閱</a></li>
-        <li><a href="zh.html#approach">教學特色</a></li>
+      <ul class="nav-links" id="site-nav">
+        <li class="has-sub">
+          <button type="button" class="nav-sub-toggle" aria-expanded="false" aria-controls="nav-programs" aria-haspopup="true">課程</button>
+          <ul id="nav-programs" class="nav-sub">
+          <li><a href="primary-zh.html">小學</a></li>
+          <li><a href="secondary-zh.html">中學</a></li>
+          <li><a href="university-zh.html">大學／考試準備</a></li>
+          </ul>
+        </li>
+        <li class="has-sub">
+          <button type="button" class="nav-sub-toggle" aria-expanded="false" aria-controls="nav-test-prep" aria-haspopup="true">考試準備</button>
+          <ul id="nav-test-prep" class="nav-sub">
+          <li><a href="dse-zh.html">HKDSE</a></li>
+          <li><a href="igcse-zh.html">IGCSE</a></li>
+          <li><a href="ib-zh.html">IB</a></li>
+          <li><a href="ielts-zh.html">雅思</a></li>
+          <li><a href="toefl-zh.html">TOEFL</a></li>
+          <li><a href="school-english-zh.html">校本／國際學校英語</a></li>
+          </ul>
+        </li>
         <li><a href="teachers-zh.html" aria-current="page">導師</a></li>
         <li><a href="free-resources-zh.html">免費資源</a></li>
         <li><a href="zh.html#contact">聯絡</a></li>
@@ -94,7 +109,7 @@
         <a href="teachers.html" class="lang-switch">EN</a>
         <a href="https://wa.me/85252887555" class="btn btn-primary nav-btn" target="_blank" rel="noopener">預約免費諮詢</a>
       </div>
-      <button class="menu-toggle" aria-label="開啟或關閉選單">☰</button>
+      <button class="menu-toggle" type="button" aria-label="開啟或關閉選單" aria-expanded="false" aria-controls="site-nav">☰</button>
     </nav>
   </header>
 
@@ -111,7 +126,7 @@
       <div class="container">
         <article class="teacher-profile" id="teacher-william">
           <div class="teacher-photo teacher-photo--william">
-            <img src="images/teacher-william.jpg?v=20261203h" alt="William 老師" width="200" height="300">
+            <img src="images/teacher-william.jpg?v=20261203i" alt="William 老師" width="200" height="300">
           </div>
           <div class="teacher-body">
             <h2>Teacher William</h2>
@@ -125,7 +140,7 @@
 
         <article class="teacher-profile" id="teacher-vera">
           <div class="teacher-photo">
-            <img src="images/teacher-vera.jpg?v=20261203h" alt="Vera 老師" width="200" height="300">
+            <img src="images/teacher-vera.jpg?v=20261203i" alt="Vera 老師" width="200" height="300">
           </div>
           <div class="teacher-body">
             <h2>Teacher Vera</h2>
@@ -147,30 +162,45 @@
     </section>
   </main>
 
-  <footer>
+    <footer>
     <div class="container footer-inner">
-      <p>Native Standard English &copy; 2026 · 個人化教學・明確目標・穩步進步</p>
+      <p>Native Standard English &copy; 2026. 個人化教學・明確目標・穩步進步</p>
+      <nav class="footer-sitemap" aria-label="網站導覽">
+        <div class="footer-col">
+          <h3>課程</h3>
+          <a href="primary-zh.html">小學</a>
+          <a href="secondary-zh.html">中學</a>
+          <a href="university-zh.html">大學／考試準備</a>
+        </div>
+        <div class="footer-col">
+          <h3>考試準備</h3>
+          <a href="dse-zh.html">HKDSE</a>
+          <a href="igcse-zh.html">IGCSE</a>
+          <a href="ib-zh.html">IB</a>
+          <a href="ielts-zh.html">雅思</a>
+          <a href="toefl-zh.html">TOEFL</a>
+          <a href="school-english-zh.html">校本／國際學校英語</a>
+        </div>
+        <div class="footer-col">
+          <h3>更多</h3>
+          <a href="teachers-zh.html">導師</a>
+          <a href="free-resources-zh.html">免費資源</a>
+          <a href="zh.html#contact">聯絡</a>
+          <a href="zh.html#subscriptions">訂閱</a>
+          <a href="account.html">我的帳戶</a>
+          <a href="privacy-zh.html">私隱政策</a>
+          <a href="terms-zh.html">條款及細則</a>
+        </div>
+      </nav>
       <nav class="footer-social" aria-label="社交平台">
         <a href="https://www.instagram.com/nativestandardenglish/" target="_blank" rel="noopener">Instagram</a>
         <a href="https://www.threads.com/@nativestandardenglish" target="_blank" rel="noopener">Threads</a>
         <a href="https://www.facebook.com/people/Native-Standard-English-Hong-Kong/61595667104503/" target="_blank" rel="noopener">Facebook</a>
         <a href="https://wa.me/85252887555" target="_blank" rel="noopener">WhatsApp</a>
       </nav>
-      <nav class="footer-legal" aria-label="網站頁面">
-        <a href="teachers-zh.html">導師</a>
-        <a href="free-resources-zh.html">免費資源</a>
-        <a href="privacy-zh.html">私隱政策</a>
-        <a href="terms-zh.html">條款及細則</a>
-      </nav>
     </div>
   </footer>
 
-  <script>
-    const menuToggle = document.querySelector('.menu-toggle');
-    const navLinks = document.querySelector('.nav-links');
-    menuToggle.addEventListener('click', () => {
-      navLinks.classList.toggle('active');
-    });
-  </script>
+  <script src="nav.js?v=20261203l"></script>
 </body>
 </html>
