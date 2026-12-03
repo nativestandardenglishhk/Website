@@ -746,3 +746,113 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+
+/* Footer links and coming-soon checkout state */
+footer {
+  padding: 2rem 1.5rem;
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.footer-inner p {
+  margin: 0;
+}
+
+.footer-social,
+.footer-legal {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem 1.25rem;
+}
+
+.footer-social a,
+.footer-legal a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer-social a:hover,
+.footer-legal a:hover {
+  text-decoration: underline;
+}
+
+.footer-legal {
+  font-size: 0.85rem;
+  opacity: 0.95;
+}
+
+.btn-soon {
+  display: inline-block;
+  cursor: default;
+  background: #8aa7c0;
+  color: #fff;
+  border: 2px solid transparent;
+  pointer-events: none;
+}
+
+.btn-soon:hover {
+  background: #8aa7c0;
+}
+
+.coming-soon-note {
+  margin: 0.75rem auto 1rem;
+  max-width: 36rem;
+  color: var(--text-light);
+  font-size: 0.95rem;
+}
+
+.whatsapp-fallback {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+}
+
+.whatsapp-fallback a {
+  color: var(--blue);
+  font-weight: 500;
+}
+
+/* Legal pages */
+.legal-page {
+  max-width: 800px;
+  margin: 3rem auto 4rem;
+  padding: 0 1.5rem;
+}
+
+.legal-page h1 {
+  margin-bottom: 0.4rem;
+}
+
+.legal-page .updated {
+  color: var(--text-light);
+  font-size: 0.95rem;
+  margin-bottom: 2rem;
+}
+
+.legal-page h2 {
+  font-size: 1.25rem;
+  margin: 2rem 0 0.75rem;
+  color: var(--blue-dark);
+}
+
+.legal-page p,
+.legal-page li {
+  color: var(--text);
+  line-height: 1.7;
+  margin-bottom: 0.85rem;
+}
+
+.legal-page ul {
+  padding-left: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.legal-page a {
+  color: var(--blue);
+}
