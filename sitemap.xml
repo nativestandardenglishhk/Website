@@ -34,6 +34,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nativestandardenglish.com/teachers.html"/>
   </url>
   <url>
+  <url>
+    <loc>https://nativestandardenglish.com/free-resources.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-HK" href="https://nativestandardenglish.com/free-resources.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-HK" href="https://nativestandardenglish.com/free-resources-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nativestandardenglish.com/free-resources.html"/>
+  </url>
+  <url>
+    <loc>https://nativestandardenglish.com/free-resources-zh.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-HK" href="https://nativestandardenglish.com/free-resources.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-HK" href="https://nativestandardenglish.com/free-resources-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nativestandardenglish.com/free-resources.html"/>
+  </url>
     <loc>https://nativestandardenglish.com/dse.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>

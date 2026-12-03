@@ -1157,3 +1157,203 @@ a.teacher-preview:hover {
 .sample-downloads a:hover .dl-action {
   color: var(--blue-dark);
 }
+
+/* Linked Test Preparation cards */
+a.test-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+a.test-card:hover,
+a.test-card:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.test-card-link {
+  display: inline-block;
+  margin-top: 0.9rem;
+  color: var(--blue);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+a.test-card:hover .test-card-link,
+a.test-card:focus-visible .test-card-link {
+  color: var(--blue-dark);
+}
+
+/* Full exam / subscription pages */
+.exam-page .zh-sub {
+  color: var(--blue-dark);
+  font-size: 1.05rem;
+  margin: 0 0 0.85rem;
+}
+
+.exam-section {
+  padding: 0.5rem 0 2.5rem;
+}
+
+.exam-narrow {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.exam-covered-list {
+  margin: 1.25rem 0 0;
+  padding-left: 1.25rem;
+}
+
+.exam-covered-list li {
+  margin: 0.45rem 0;
+  color: var(--text);
+  line-height: 1.55;
+}
+
+.exam-how .steps {
+  margin-top: 1.5rem;
+}
+
+.exam-page .sample-box {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  margin: 0 0 2rem;
+}
+
+.exam-page .locked-item {
+  background: #f5f5f5;
+  padding: 1rem;
+  margin: 0.5rem 0;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.exam-page .lock {
+  color: #888;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+.exam-cta {
+  text-align: center;
+  margin: 2.5rem 0 1rem;
+}
+
+.exam-cta h2 {
+  margin-bottom: 0.75rem;
+}
+
+.exam-cta .btn-outline {
+  margin-top: 0.75rem;
+}
+
+/* Homepage Free Resources preview */
+.free-resources-preview {
+  padding: 5rem 0;
+  background: var(--white);
+}
+
+.free-resources-preview h2 {
+  text-align: center;
+  font-size: 2.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.free-resource-groups {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin: 2rem auto 0;
+  max-width: 960px;
+}
+
+@media (max-width: 900px) {
+  .free-resource-groups {
+    grid-template-columns: 1fr;
+  }
+}
+
+a.free-resource-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  background: var(--cream);
+  padding: 1.75rem;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  border-top: 4px solid var(--blue);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+a.free-resource-card:hover,
+a.free-resource-card:focus-visible {
+  transform: translateY(-2px);
+}
+
+.free-resource-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.3rem;
+  color: var(--blue-dark);
+}
+
+.free-resource-card .zh,
+.free-resource-card .en {
+  color: var(--text-light);
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.free-resource-card p {
+  color: var(--text-light);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Dedicated Free Resources page */
+.resources-list {
+  padding: 0 1.5rem 3.5rem;
+}
+
+.resources-page .resource-group {
+  margin: 0 0 2rem;
+}
+
+.resources-page .resource-group h2 {
+  font-size: 1.7rem;
+  margin-bottom: 0.3rem;
+}
+
+.resources-page .resource-group .zh-sub,
+.resources-page .resource-group .en {
+  color: var(--text-light);
+  margin: 0 0 1.15rem;
+}
+
+.resource-exam-link,
+.sample-hub-link {
+  margin: 1.1rem 0 0;
+}
+
+.resource-exam-link a,
+.sample-hub-link a {
+  font-weight: 600;
+  color: var(--blue);
+}
+
+.dl-en {
+  font-weight: 500;
+  color: var(--text-light);
+}
+
+.resources-whatsapp {
+  text-align: center;
+  margin: 0.5rem 0 0;
+}
