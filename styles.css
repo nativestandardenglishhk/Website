@@ -15,6 +15,11 @@
   box-sizing: border-box;
 }
 
+img {
+  max-width: 100%;
+  height: auto;
+}
+
 body {
   font-family: 'Inter', 'Noto Sans TC', system-ui, sans-serif;
   color: var(--text);
@@ -52,6 +57,7 @@ header {
   padding: 0.85rem 1.5rem;
   max-width: 1320px;
   margin: 0 auto;
+  position: relative;
 }
 
 .logo {
@@ -148,6 +154,10 @@ a.logo {
   align-items: center;
   gap: 0.65rem;
   flex-shrink: 0;
+  margin-left: auto;
+}
+
+.nav-links + .nav-actions {
   margin-left: 0.75rem;
 }
 
@@ -633,8 +643,8 @@ footer {
   }
 }
 
-/* Collapse the nav before labels wrap or overlap (this happens well above 900px). */
-@media (max-width: 1200px) {
+/* Collapse the nav at 1440px and below so 13- and 14-inch laptops get the compact header. */
+@media (max-width: 1440px) {
   .nav-links {
     display: none;
     flex-direction: column;
@@ -660,6 +670,7 @@ footer {
   }
   .menu-toggle {
     display: block;
+    flex-shrink: 0;
     margin-left: 0.25rem;
   }
   .nav-actions {
@@ -924,7 +935,7 @@ footer {
 
 .teacher-profile {
   display: grid;
-  grid-template-columns: minmax(200px, 260px) 1fr;
+  grid-template-columns: minmax(200px, 300px) 1fr;
   gap: 2rem;
   align-items: start;
   background: var(--white);
@@ -936,18 +947,20 @@ footer {
 }
 
 .teacher-photo {
-  background: var(--cream);
-  border-radius: 10px;
+  width: 100%;
+  max-width: 300px;
+  aspect-ratio: 4 / 5;
   overflow: hidden;
-  text-align: center;
+  border-radius: 10px;
+  background: var(--cream);
 }
 
 .teacher-photo img {
   display: block;
   width: 100%;
-  height: auto;
-  object-fit: contain;
-  object-position: center top;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
 }
 
 .teacher-body h2 {
@@ -991,18 +1004,18 @@ footer {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 2rem;
-  margin-top: 2rem;
+  margin: 2rem auto 0;
+  max-width: 960px;
 }
 
 .teacher-preview {
-  display: grid;
-  grid-template-columns: 120px 1fr;
-  gap: 1.25rem;
-  align-items: center;
+  display: flex;
+  flex-direction: column;
   background: var(--cream);
   border-radius: 12px;
   box-shadow: var(--shadow);
-  padding: 1.25rem;
+  padding: 0;
+  overflow: hidden;
   text-decoration: none;
   color: inherit;
   border-top: 4px solid var(--blue);
@@ -1015,18 +1028,22 @@ a.teacher-preview:hover {
 }
 
 .teacher-preview-photo {
-  width: 120px;
-  height: 150px;
-  border-radius: 8px;
+  width: 100%;
+  aspect-ratio: 4 / 5;
   overflow: hidden;
   background: var(--white);
 }
 
 .teacher-preview-photo img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center 18%;
+}
+
+.teacher-preview-body {
+  padding: 1.25rem 1.5rem 1.5rem;
 }
 
 .teacher-preview h3 {
@@ -1057,7 +1074,7 @@ a.teacher-preview:hover {
   }
 
   .teacher-photo img {
-    max-height: 420px;
+    height: 100%;
     margin: 0 auto;
   }
 
@@ -1067,23 +1084,13 @@ a.teacher-preview:hover {
 
   .teacher-previews {
     grid-template-columns: 1fr;
+    max-width: 420px;
   }
 }
 
 @media (max-width: 560px) {
   .page-intro h1 {
     font-size: 2rem;
-  }
-
-  .teacher-preview {
-    grid-template-columns: 96px 1fr;
-    gap: 1rem;
-    padding: 1rem;
-  }
-
-  .teacher-preview-photo {
-    width: 96px;
-    height: 120px;
   }
 }
 
